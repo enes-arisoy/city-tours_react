@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# City Tours Redux 🏙️
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+City Tours Redux is a small React application that shows a list of city tours with details like price, rating, category and available dates. Users can remove tours from the list and see the current active tour count in the navbar.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- Render a set of tour cards from local tour data
+- Remove tour cards with a close button
+- Display active tour count in the navbar
+- Support category-based tour filtering as an easy extension
+- Uses Tailwind CSS for styling and React Icons for UI icons
 
-### `npm start`
+## 🧠 Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React 19
+- Vite
+- Tailwind CSS
+- React Icons
+- ESLint
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Getting Started
 
-### `npm test`
+### Requirements
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js 18+ or 20+
+- npm
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm install
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Run Development Server
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm run dev
+```
 
-### `npm run eject`
+Open the local URL shown in the terminal to view the app in the browser.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Build for Production
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm run build
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Preview
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm run preview
+```
 
-## Learn More
+## 📁 Project Structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- `src/main.jsx` — entry point and React Router setup
+- `src/App.jsx` — main app component, state management and data flow
+- `src/components/navbar/navbar.jsx` — navigation bar and active tour count
+- `src/components/tourList/tourList.jsx` — component that renders the tour cards
+- `src/components/tour/tour.jsx` — individual tour card component
+- `src/components/detail/` — components for tour details
+- `src/utils/tourData.js` — initial tour data
+- `src/index.css` — global styles
+- `vite.config.js` — Vite configuration
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 💡 Suggested Improvements
 
-### Code Splitting
+- Add selected category state in `App.jsx` for category filtering
+- Use React Context or Redux for global state management if the app grows
+- Expand existing React Router routes for more pages or nested details
+- Add more tour data plus search/sort features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🎬 Demo
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+![City Tours Demo](cityTours.gif)
